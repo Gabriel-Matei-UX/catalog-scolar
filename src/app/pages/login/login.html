@@ -1,0 +1,57 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="login-header">
+      <h1>Catalog Școlar</h1>
+      <p>Autentifică-te pentru a continua</p>
+    </div>
+
+    <form (ngSubmit)="onSubmit()" class="login-form">
+      <div class="form-group">
+        <label for="identifier">Email sau Nickname</label>
+        <input
+          type="text"
+          id="identifier"
+          [ngModel]="identifier()"
+          (ngModelChange)="identifier.set($event)"
+          name="identifier"
+          placeholder="ex: admin@catalog.ro sau admin"
+          autocomplete="username"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Parolă</label>
+        <input
+          type="password"
+          id="password"
+          [ngModel]="password()"
+          (ngModelChange)="password.set($event)"
+          name="password"
+          placeholder="Introdu parola"
+          autocomplete="current-password"
+        />
+      </div>
+
+      @if (errorMessage()) {
+        <div class="error-message">{{ errorMessage() }}</div>
+      }
+
+      <button type="submit" class="login-btn" [disabled]="isLoading()">
+        @if (isLoading()) {
+          <span class="spinner"></span>
+        } @else {
+          Autentificare
+        }
+      </button>
+    </form>
+
+    <div class="register-section">
+      <p>Nu ai cont?</p>
+      <a routerLink="/register" class="register-btn">Crează un cont</a>
+    </div>
+
+    <div class="login-footer">
+      <p>Date de test admin: <code>admin&#64;catalog.ro</code> / <code>admin123</code></p>
+    </div>
+  </div>
+</div>

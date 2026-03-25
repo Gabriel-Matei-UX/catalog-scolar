@@ -1,0 +1,236 @@
+.welcome-layout {
+  min-height: 100vh;
+  background: #fcfcfa;
+}
+
+.welcome-header {
+  background: #fff;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  padding: 24px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  .header-content {
+    h1 {
+      color: #393939;
+      font-size: 24px;
+      margin: 0;
+      
+      .subject {
+        color: #34c934;
+        font-weight: 600;
+      }
+    }
+  }
+
+  .logout-btn {
+    padding: 10px 24px;
+    background: rgba(33, 167, 14, 0.7);
+    color: white;
+    border: 1px solid rgba(33, 167, 14, 0.9);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+
+    &:hover {
+      background: rgba(33, 167, 14, 0.9);
+    }
+  }
+}
+
+.main-content {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #fcfcfa;
+}
+
+.loading, .no-subject {
+  text-align: center;
+  color: white;
+  font-size: 18px;
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  margin-top: 40px;
+}
+
+.students-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+  background: #fcfcfa;
+}
+
+.student-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  border: solid 1px #e3e3e3;
+  transition: all .3s;
+
+  .student-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 46px;
+    border-bottom: 2px solid #e2e8f0;
+    position: relative;
+
+    &:before {
+      content: '';
+      display: block;
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 36px;
+      height: 36px;
+      transform: translate(0, -50%);
+    }
+  }
+
+  &.subject-biologie {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/biology.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  &.subject-chimie {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/chemistry.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  &.subject-desen {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/color-palette.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  &.subject-desen-tehnic {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/geometry.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  &.subject-educatie-fizica {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/gym.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  &.subject-fizica {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/physics.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  &.subject-limba-engleza {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/eng.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+  &.subject-limba-romana {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/lb-romana.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+  &.subject-matematica {
+    .student-name {
+      &:before {
+        background: url('../../../../public/images/mathematics.png') scroll 50% 50% no-repeat;
+        background-size: contain;
+      }
+    }
+  }
+
+  .existing-grades {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .existing-grade {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border-left: 4px solid #6366f1;
+
+    .grade-label {
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .grade-date {
+      font-size: 12px;
+      color: #64748b;
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .welcome-header {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .logout-btn {
+      margin-left: auto;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .welcome-header {
+    padding: 20px;
+    gap: 20px;
+
+    .header-content {
+      h1 {
+        font-size: calc(16px + 1.04vw);
+        line-height: 1.5;
+      }
+    }
+
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}

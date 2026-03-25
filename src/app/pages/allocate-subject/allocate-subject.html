@@ -1,0 +1,113 @@
+<div class="page-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header" (click)="toggleSidebar()">
+      <h2>Catalog</h2>
+      <div class="sidebar-trigger">
+        <i></i>
+      </div>
+    </div>
+
+    <div class="navbar-scrolling">
+      <nav class="sidebar-nav">
+        <a routerLink="/dashboard" class="nav-item">
+          <span class="nav-icon">📊</span>
+          Dashboard
+        </a>
+        <a routerLink="/add-subject" class="nav-item">
+          <span class="nav-icon">📚</span>
+          Adaugă materie
+        </a>
+        <a routerLink="/add-student" class="nav-item">
+          <span class="nav-icon">👨‍🎓</span>
+          Adaugă elev
+        </a>
+        <a routerLink="/allocate-subject" class="nav-item active">
+          <span class="nav-icon">👨‍🏫</span>
+          Alocă materie
+        </a>
+        <a routerLink="/add-user" class="nav-item">
+          <span class="nav-icon">👤</span>
+          Adaugă utilizator
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-info">
+          <span class="user-role">{{ currentUser()?.role }}</span>
+          <span class="user-email">{{ currentUser()?.email }}</span>
+        </div>
+        <button class="logout-btn" (click)="logout()">Delogare</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="form-container">
+      <button class="back-btn" (click)="goBack()">← Înapoi la dashboard</button>
+
+      <div class="form-card">
+        <h1>Alocă materie unui profesor</h1>
+        <p class="form-description">Selectează un profesor și materia pe care o predă.</p>
+
+        <div class="form">
+          <!-- User dropdown -->
+          <div class="form-group">
+            <label for="userSelect">Profesor</label>
+            <select
+              id="userSelect"
+              [ngModel]="selectedUserId()"
+              (ngModelChange)="selectedUserId.set($event); onUserChange()"
+              [disabled]="users().length === 0"
+            >
+              <option value="">-- Selectează profesor --</option>
+              @for (user of users(); track user.id) {
+                <option [value]="user.id">{{ user.nickname }}</option>
+              }
+            </select>
+            @if (users().length === 0) {
+              <small class="hint">Nu există profesori disponibili.</small>
+            }
+          </div>
+
+          <!-- Subject dropdown -->
+          <div class="form-group">
+            <label for="subjectSelect">Materie</label>
+            <select
+              id="subjectSelect"
+              [ngModel]="selectedSubjectId()"
+              (ngModelChange)="selectedSubjectId.set($event)"
+              [disabled]="!selectedUserId() || subjects().length === 0"
+            >
+              <option value="">-- Selectează materie --</option>
+              @for (subject of subjects(); track subject.id) {
+                <option [value]="subject.id">{{ subject.name }}</option>
+              }
+            </select>
+            @if (!selectedUserId()) {
+              <small class="hint">Selectează mai întâi un profesor.</small>
+            }
+          </div>
+
+          @if (errorMessage()) {
+            <div class="error-message">{{ errorMessage() }}</div>
+          }
+
+          @if (successMessage()) {
+            <div class="success-message">{{ successMessage() }}</div>
+          }
+
+          <button
+            type="button"
+            class="submit-btn"
+            (click)="onApply()"
+            [disabled]="!selectedUserId() || !selectedSubjectId()"
+          >
+            Alocă
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

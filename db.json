@@ -1,0 +1,485 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@catalog.ro",
+      "nickname": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "Ze382LZIfYM",
+      "email": "tudorache.costin@catalog.ro",
+      "nickname": "Tudorache Costin",
+      "password": "tc123!",
+      "role": "teacher"
+    },
+    {
+      "id": "kODBIiIo8TU",
+      "email": "matei.rodica@catalog.ro",
+      "nickname": "Rodica Matei",
+      "password": "mr123!",
+      "role": "teacher"
+    },
+    {
+      "id": "4Loazi0wVv4",
+      "email": "manolache.tudorel@catalog.ro",
+      "nickname": "Manolache Tudorel",
+      "password": "mt123!",
+      "role": "teacher"
+    },
+    {
+      "id": "h9RONVCUWkA",
+      "email": "bobita.aurel@catalog.ro",
+      "nickname": "Bobita Aurel",
+      "password": "ba123!",
+      "role": "teacher"
+    },
+    {
+      "id": "MUNcYAFxDN0",
+      "email": "parent.md@catalog.ro",
+      "nickname": "Parinte MD",
+      "password": "pmd123!",
+      "role": "parent",
+      "linkedStudentId": "NiqL1CZs24I"
+    },
+    {
+      "id": "yVnQKAlVQQg",
+      "email": "parent.tc@catalog.ro",
+      "nickname": "Parinte TC",
+      "password": "ptc123!",
+      "role": "parent",
+      "linkedStudentId": "XD1ha0avNNw"
+    },
+    {
+      "id": "UDjv0QXVOw8",
+      "email": "parent.pi@catalog.ro",
+      "nickname": "Parinte PI",
+      "password": "ppi123!",
+      "role": "parent",
+      "linkedStudentId": "NhC5iHbQa9o"
+    },
+    {
+      "id": "CY1IeSOSajg",
+      "email": "parinte.md@catalog.ro",
+      "nickname": "Parinte MD",
+      "password": "pmd123!",
+      "role": "parent",
+      "linkedStudentId": "T4NvCc_8hT8"
+    },
+    {
+      "id": "xzzYU4GKSuw",
+      "email": "voinea.ioana@catalog.ro",
+      "nickname": "Voinea Ioana",
+      "password": "vi123!",
+      "role": "teacher"
+    },
+    {
+      "id": "o5vInA9A7gA",
+      "email": "parinte.ma@catalog.ro",
+      "nickname": "Parinte MA",
+      "password": "pma123!",
+      "role": "parent",
+      "linkedStudentId": "06JxPsIMGFQ"
+    }
+  ],
+  "subjects": [
+    {
+      "name": "Matematică",
+      "createdAt": "2026-03-22T12:34:02.436Z",
+      "id": "VW7wifI0T-g"
+    },
+    {
+      "name": "Fizică",
+      "createdAt": "2026-03-22T12:43:48.090Z",
+      "id": "Lub6T1wMw-s"
+    },
+    {
+      "name": "Educație fizică",
+      "createdAt": "2026-03-22T12:46:40.739Z",
+      "id": "7-HI99pkY5Y"
+    },
+    {
+      "name": "Limba Română",
+      "createdAt": "2026-03-22T13:28:04.800Z",
+      "id": "JslIS6UHZgU"
+    },
+    {
+      "name": "Desen",
+      "createdAt": "2026-03-22T13:41:02.090Z",
+      "id": "_Cs0I-PJAxU"
+    },
+    {
+      "name": "Chimie",
+      "createdAt": "2026-03-22T13:54:54.006Z",
+      "id": "bVLAvAdhvZc"
+    },
+    {
+      "name": "Biologie",
+      "createdAt": "2026-03-22T15:30:47.889Z",
+      "id": "iPrWwsvCQ0g"
+    },
+    {
+      "name": "Limba Engleză",
+      "createdAt": "2026-03-23T10:45:52.563Z",
+      "id": "fYMBO0oye3M"
+    },
+    {
+      "name": "Desen Tehnic",
+      "createdAt": "2026-03-23T15:13:46.586Z",
+      "id": "5b9FzYelr-M"
+    }
+  ],
+  "students": [
+    {
+      "firstName": "Popescu",
+      "lastName": "Ion",
+      "createdAt": "2026-03-22T12:47:39.605Z",
+      "id": "NhC5iHbQa9o"
+    },
+    {
+      "firstName": "Vasile",
+      "lastName": "Ion",
+      "createdAt": "2026-03-22T13:22:30.181Z",
+      "id": "EwVk9y1d8tY"
+    },
+    {
+      "firstName": "Vasile",
+      "lastName": "Maria",
+      "createdAt": "2026-03-22T13:41:46.054Z",
+      "id": "HSWGweH5_v0"
+    },
+    {
+      "firstName": "Iliescu",
+      "lastName": "Vasilica",
+      "createdAt": "2026-03-22T13:51:38.607Z",
+      "id": "lAVLf1F-k0o"
+    },
+    {
+      "firstName": "Teodorescu",
+      "lastName": "Ciprian",
+      "createdAt": "2026-03-22T13:55:22.766Z",
+      "id": "XD1ha0avNNw"
+    },
+    {
+      "firstName": "Preda",
+      "lastName": "Marius",
+      "createdAt": "2026-03-23T10:46:13.668Z",
+      "id": "A79YoIKzEHM"
+    },
+    {
+      "firstName": "Ghita",
+      "lastName": "Aurel",
+      "createdAt": "2026-03-23T12:27:20.410Z",
+      "id": "aynKb8EkefY"
+    },
+    {
+      "firstName": "Boldescu",
+      "lastName": "Stefan",
+      "createdAt": "2026-03-23T12:27:36.214Z",
+      "id": "JKXQe5sxhjc"
+    },
+    {
+      "firstName": "Matei",
+      "lastName": "Andreea",
+      "createdAt": "2026-03-23T12:28:01.311Z",
+      "id": "sBKAo-cZL8c"
+    },
+    {
+      "firstName": "Matei",
+      "lastName": "Daniel",
+      "createdAt": "2026-03-23T12:45:52.324Z",
+      "id": "NiqL1CZs24I"
+    },
+    {
+      "firstName": "Dorian",
+      "lastName": "Popescu",
+      "createdAt": "2026-03-23T16:43:05.317Z",
+      "id": "_1pTS4pGRwQ"
+    },
+    {
+      "firstName": "Mares",
+      "lastName": "Dima",
+      "createdAt": "2026-03-24T10:33:31.701Z",
+      "id": "T4NvCc_8hT8"
+    },
+    {
+      "firstName": "Geogescu",
+      "lastName": "Mihaela",
+      "createdAt": "2026-03-24T13:27:54.159Z",
+      "id": "0op25FVbSmg"
+    },
+    {
+      "firstName": "Mihalcea",
+      "lastName": "Adriana",
+      "createdAt": "2026-03-24T13:28:41.736Z",
+      "id": "06JxPsIMGFQ"
+    }
+  ],
+  "allocations": [
+    {
+      "userId": "Ze382LZIfYM",
+      "subjectId": "7-HI99pkY5Y",
+      "allocatedAt": "2026-03-22T15:27:11.016Z",
+      "id": "wv9wakXB6dc"
+    },
+    {
+      "userId": "kODBIiIo8TU",
+      "subjectId": "JslIS6UHZgU",
+      "allocatedAt": "2026-03-22T15:27:30.780Z",
+      "id": "znuXNQJuemA"
+    },
+    {
+      "userId": "4Loazi0wVv4",
+      "subjectId": "VW7wifI0T-g",
+      "allocatedAt": "2026-03-22T15:32:44.976Z",
+      "id": "l-EHn3IFVtw"
+    },
+    {
+      "userId": "h9RONVCUWkA",
+      "subjectId": "_Cs0I-PJAxU",
+      "allocatedAt": "2026-03-23T12:46:59.933Z",
+      "id": "Apx54g_MHXc"
+    },
+    {
+      "userId": "xzzYU4GKSuw",
+      "subjectId": "bVLAvAdhvZc",
+      "id": "cqnEnJ7HaSo"
+    }
+  ],
+  "grades": [
+    {
+      "studentId": "NhC5iHbQa9o",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T11:58:13.424Z",
+      "id": "3eJK7NC9jP0"
+    },
+    {
+      "studentId": "NhC5iHbQa9o",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Insuficient",
+      "createdAt": "2026-03-23T11:59:13.091Z",
+      "id": "fLB4bL9D62M"
+    },
+    {
+      "studentId": "NhC5iHbQa9o",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Suficient",
+      "createdAt": "2026-03-23T12:00:31.295Z",
+      "id": "9En-WwgoMjI"
+    },
+    {
+      "studentId": "A79YoIKzEHM",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Bine",
+      "createdAt": "2026-03-23T12:01:46.945Z",
+      "id": "Z9zRF2LC4qY"
+    },
+    {
+      "studentId": "HSWGweH5_v0",
+      "subjectId": "7-HI99pkY5Y",
+      "teacherId": "Ze382LZIfYM",
+      "grade": "Bine",
+      "createdAt": "2026-03-23T12:02:11.241Z",
+      "id": "uwFntWp7bAo"
+    },
+    {
+      "studentId": "A79YoIKzEHM",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T12:02:54.300Z",
+      "id": "VqndJnzjObU"
+    },
+    {
+      "studentId": "HSWGweH5_v0",
+      "subjectId": "7-HI99pkY5Y",
+      "teacherId": "Ze382LZIfYM",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T12:04:01.858Z",
+      "id": "iDqsSxM37DY"
+    },
+    {
+      "studentId": "NhC5iHbQa9o",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T12:04:28.455Z",
+      "id": "N6EruoTjuEU"
+    },
+    {
+      "studentId": "JKXQe5sxhjc",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Bine",
+      "createdAt": "2026-03-23T12:45:12.873Z",
+      "id": "pwtS-BiVJgc"
+    },
+    {
+      "studentId": "JKXQe5sxhjc",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T12:45:19.991Z",
+      "id": "ZBeX-eRs1qs"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "_Cs0I-PJAxU",
+      "teacherId": "h9RONVCUWkA",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T12:47:27.559Z",
+      "id": "jxC0Uekdi4k"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T14:06:17.154Z",
+      "id": "R4wOkURQZ44"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "7-HI99pkY5Y",
+      "teacherId": "Ze382LZIfYM",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T14:06:49.902Z",
+      "id": "gba43zQj84U"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "VW7wifI0T-g",
+      "teacherId": "4Loazi0wVv4",
+      "grade": "Bine",
+      "createdAt": "2026-03-23T14:07:13.980Z",
+      "id": "-Ik5biuXIFo"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "VW7wifI0T-g",
+      "teacherId": "4Loazi0wVv4",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T14:07:18.049Z",
+      "id": "_V22rs2ptmc"
+    },
+    {
+      "studentId": "aynKb8EkefY",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Insuficient",
+      "createdAt": "2026-03-23T15:34:25.906Z",
+      "id": "pNlhLdCAqOE"
+    },
+    {
+      "studentId": "HSWGweH5_v0",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Suficient",
+      "createdAt": "2026-03-23T15:34:30.233Z",
+      "id": "4nJzLGeBZYY"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "JslIS6UHZgU",
+      "teacherId": "kODBIiIo8TU",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T16:43:50.766Z",
+      "id": "nR0KXppoprA"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "VW7wifI0T-g",
+      "teacherId": "4Loazi0wVv4",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-23T16:45:26.941Z",
+      "id": "844R9MvZAT4"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "iPrWwsvCQ0g",
+      "teacherId": "xzzYU4GKSuw",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-24T10:40:13.719Z",
+      "id": "92u9Alnicpo"
+    },
+    {
+      "studentId": "sBKAo-cZL8c",
+      "subjectId": "iPrWwsvCQ0g",
+      "teacherId": "xzzYU4GKSuw",
+      "grade": "Bine",
+      "createdAt": "2026-03-24T10:40:18.263Z",
+      "id": "-w8C4D5dV1o"
+    },
+    {
+      "studentId": "aynKb8EkefY",
+      "subjectId": "iPrWwsvCQ0g",
+      "teacherId": "xzzYU4GKSuw",
+      "grade": "Suficient",
+      "createdAt": "2026-03-24T10:40:22.591Z",
+      "id": "g5JobD_ycdQ"
+    },
+    {
+      "studentId": "_1pTS4pGRwQ",
+      "subjectId": "iPrWwsvCQ0g",
+      "teacherId": "xzzYU4GKSuw",
+      "grade": "Foarte Bine",
+      "createdAt": "2026-03-24T10:40:25.999Z",
+      "id": "l3bmBpSaEGQ"
+    },
+    {
+      "studentId": "T4NvCc_8hT8",
+      "subjectId": "_Cs0I-PJAxU",
+      "teacherId": "h9RONVCUWkA",
+      "grade": "Bine",
+      "createdAt": "2026-03-24T13:46:35.091Z",
+      "id": "mS2NajHNp4k"
+    },
+    {
+      "studentId": "JKXQe5sxhjc",
+      "subjectId": "_Cs0I-PJAxU",
+      "teacherId": "h9RONVCUWkA",
+      "grade": "Insuficient",
+      "createdAt": "2026-03-24T13:46:45.907Z",
+      "id": "pD6viEdiGwM"
+    },
+    {
+      "studentId": "aynKb8EkefY",
+      "subjectId": "_Cs0I-PJAxU",
+      "teacherId": "h9RONVCUWkA",
+      "grade": "Suficient",
+      "createdAt": "2026-03-24T13:52:00.287Z",
+      "id": "7j_a4Z402os"
+    },
+    {
+      "studentId": "NiqL1CZs24I",
+      "subjectId": "_Cs0I-PJAxU",
+      "teacherId": "h9RONVCUWkA",
+      "grade": "Bine",
+      "createdAt": "2026-03-24T13:52:17.713Z",
+      "id": "1eyKuJJZilk"
+    },
+    {
+      "studentId": "_1pTS4pGRwQ",
+      "subjectId": "_Cs0I-PJAxU",
+      "teacherId": "h9RONVCUWkA",
+      "grade": "Bine",
+      "createdAt": "2026-03-24T13:52:34.980Z",
+      "id": "BvTwNGQVaus"
+    },
+    {
+      "studentId": "JKXQe5sxhjc",
+      "subjectId": "VW7wifI0T-g",
+      "teacherId": "4Loazi0wVv4",
+      "grade": "Insuficient",
+      "createdAt": "2026-03-24T13:59:57.536Z",
+      "id": "9Xlhv0lTKM4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

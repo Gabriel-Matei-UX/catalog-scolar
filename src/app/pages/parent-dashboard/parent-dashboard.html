@@ -1,0 +1,43 @@
+<div class="welcome-layout">
+  <!-- Header -->
+  <header class="welcome-header">
+    <div class="header-content">
+      <h1>Bine ai venit, {{ currentUser()?.nickname }}, părintele elevului <span class="subject">{{ studentName() }}</span>!</h1>
+    </div>
+    <button class="logout-btn" (click)="logout()">Delogare</button>
+  </header>
+
+  <!-- Main Content - Subject Grid -->
+  <main class="main-content">
+    @if (isLoading()) {
+      <div class="loading">Se încarcă...</div>
+    } @else if (!currentUser()?.linkedStudentId) {
+      <div class="no-subject">
+        <p>Nu aveți niciun elev asociat contului.</p>
+      </div>
+    } @else if (subjectsWithGrades().length === 0) {
+      <div class="no-subject">
+        <p>Nu există note pentru acest elev.</p>
+      </div>
+    } @else {
+      <div class="students-grid">
+        @for (subject of subjectsWithGrades(); track subject.subjectId) {
+          <div class="student-card subject-{{ getSubjectClass(subject.subjectName) }}">
+            <div class="student-name">{{ subject.subjectName }}</div>
+
+            @if (subject.grades.length > 0) {
+              <div class="existing-grades">
+                @for (eg of subject.grades; track eg.id) {
+                  <div class="existing-grade">
+                    <span class="grade-label">{{ eg.grade }}</span>
+                    <span class="grade-date">{{ eg.createdAt | date:'dd/MM/yyyy, HH:mm' }}</span>
+                  </div>
+                }
+              </div>
+            }
+          </div>
+        }
+      </div>
+    }
+  </main>
+</div>

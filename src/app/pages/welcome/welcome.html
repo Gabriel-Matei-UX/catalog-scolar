@@ -1,0 +1,66 @@
+<div class="welcome-layout">
+  <!-- Header -->
+  <header class="welcome-header">
+    <div class="header-content">
+      <h1>Bine ai venit, {{ currentUser()?.nickname }}, profesor de <span class="subject">{{ subjectName() }}</span>!</h1>
+    </div>
+    <button class="logout-btn" (click)="logout()">Delogare</button>
+  </header>
+
+  <!-- Main Content - Student Grid -->
+  <main class="main-content">
+    @if (isLoading()) {
+      <div class="loading">Se încarcă...</div>
+    } @else if (subjectName() === 'Nicio materie alocată') {
+      <div class="no-subject">
+        <p>Nu ai nicio materie alocată. Contactează administratorul.</p>
+      </div>
+    } @else {
+      <div class="students-grid">
+        @for (student of students(); track student.id) {
+          <div class="student-card">
+            <div class="student-name">{{ student.firstName }} {{ student.lastName }}</div>
+
+            @if (student.existingGrades.length > 0) {
+              <div class="existing-grades">
+                @for (eg of student.existingGrades; track eg.id) {
+                  <div class="existing-grade">
+                    <span class="grade-label">{{ eg.grade }}</span>
+                    <span class="grade-date">{{ eg.createdAt | date:'dd/MM/yyyy, HH:mm' }}</span>
+                  </div>
+                }
+              </div>
+            }
+
+            <div class="grade-select">
+              <select
+                [ngModel]="student.selectedGrade"
+                (ngModelChange)="onGradeChange(student.id, $event)"
+              >
+                <option value="">Selectează notă</option>
+                <option value="Insuficient">Insuficient</option>
+                <option value="Suficient">Suficient</option>
+                <option value="Bine">Bine</option>
+                <option value="Foarte Bine">Foarte Bine</option>
+              </select>
+            </div>
+          </div>
+        }
+      </div>
+    }
+  </main>
+
+  <!-- Confirmation Dialog -->
+  @if (showConfirmDialog()) {
+    <div class="dialog-overlay" (click)="closeDialog()">
+      <div class="dialog" (click)="$event.stopPropagation()">
+        <h2>Confirmare</h2>
+        <p>Dorești să salvezi nota <strong>{{ pendingGrade() }}</strong> pentru acest elev?</p>
+        <div class="dialog-buttons">
+          <button class="btn-cancel" (click)="closeDialog()">Cancel</button>
+          <button class="btn-save" (click)="confirmSave()">Salvează</button>
+        </div>
+      </div>
+    </div>
+  }
+</div>

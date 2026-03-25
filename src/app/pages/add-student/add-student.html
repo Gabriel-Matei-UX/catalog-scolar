@@ -1,0 +1,105 @@
+<div class="page-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header" (click)="toggleSidebar()">
+      <h2>Catalog</h2>
+      <div class="sidebar-trigger">
+        <i></i>
+      </div>
+    </div>
+
+    <div class="navbar-scrolling">
+      <nav class="sidebar-nav">
+        <a routerLink="/dashboard" class="nav-item">
+          <span class="nav-icon">📊</span>
+          Dashboard
+        </a>
+        <a routerLink="/add-subject" class="nav-item">
+          <span class="nav-icon">📚</span>
+          Adaugă materie
+        </a>
+        <a routerLink="/add-student" class="nav-item active">
+          <span class="nav-icon">👨‍🎓</span>
+          Adaugă elev
+        </a>
+        <a routerLink="/allocate-subject" class="nav-item">
+          <span class="nav-icon">👨‍🏫</span>
+          Alocă materie
+        </a>
+        <a routerLink="/add-user" class="nav-item">
+          <span class="nav-icon">👤</span>
+          Adaugă utilizator
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-info">
+          <span class="user-role">{{ currentUser()?.role }}</span>
+          <span class="user-email">{{ currentUser()?.email }}</span>
+        </div>
+        <button class="logout-btn" (click)="logout()">Delogare</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="form-container">
+      <button class="back-btn" (click)="goBack()">← Înapoi la dashboard</button>
+
+      @if (isSaved()) {
+        <div class="success-card">
+          <div class="success-icon">✅</div>
+          <h1>Succes!</h1>
+          <p>{{ successMessage() }}</p>
+          <button class="submit-btn" (click)="goBack()">← Înapoi la dashboard</button>
+        </div>
+      } @else {
+        <div class="form-card">
+          <h1>Adaugă elev nou</h1>
+          <p class="form-description">Completează formularul de mai jos pentru a adăuga un elev nou în catalog.</p>
+
+          <form (ngSubmit)="onSubmit()" class="form">
+            <div class="form-group">
+              <label for="firstName">Nume</label>
+              <input
+                type="text"
+                id="firstName"
+                [ngModel]="firstName()"
+                (ngModelChange)="firstName.set($event)"
+                name="firstName"
+                placeholder="ex: Popescu"
+                [disabled]="isLoading()"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="lastName">Prenume</label>
+              <input
+                type="text"
+                id="lastName"
+                [ngModel]="lastName()"
+                (ngModelChange)="lastName.set($event)"
+                name="lastName"
+                placeholder="ex: Maria"
+                [disabled]="isLoading()"
+              />
+            </div>
+
+            @if (errorMessage()) {
+              <div class="error-message">{{ errorMessage() }}</div>
+            }
+
+            <button type="submit" class="submit-btn" [disabled]="isLoading()">
+              @if (isLoading()) {
+                Se salvează...
+              } @else {
+                Adaugă
+              }
+            </button>
+          </form>
+        </div>
+      }
+    </div>
+  </main>
+</div>

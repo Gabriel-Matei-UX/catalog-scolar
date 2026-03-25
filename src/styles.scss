@@ -1,0 +1,100 @@
+*,
+*:before,
+*:after {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Arial", "Sans-Serif";
+    background: #0f0f1a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    select {
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        -ms-appearance: none;
+        -o-appearance: none;
+        background: url('../public/images/select-icon.png') scroll 100% 50% no-repeat !important;
+        background-size: 28px !important;
+
+        &:focus {
+            background: url('../public/images/select-icon.png') scroll 100% 50% no-repeat !important;
+            background-size: 28px !important;
+        }
+    }
+}
+
+.sidebar-close {
+    .sidebar {
+        transform: translateX(-100%) !important;
+
+        .sidebar-trigger {
+            right: -50px !important;
+
+            i {
+                display: inline-block;
+                transform: rotate(0) !important;
+
+                &:before,
+                &:after {
+                    display: inline-block !important;
+                }
+
+                &:before {
+                    top: -6px;
+                }
+
+                &:after {
+                    top: 6px !important;
+                    transform: rotate(0) !important;
+                }
+            }
+        }
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+
+        .form-container {
+            .back-btn {
+                margin-left: 50px !important;
+            }
+        }
+    }
+}
+
+.form-container {
+    position: relative;
+}
+
+.is-loading {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .5);
+}
+
+@media (max-width: 767px) {
+    .main-content {
+        .form-container {
+            .back-btn {
+                margin-left: 50px !important;
+            }
+        }
+    }
+}
